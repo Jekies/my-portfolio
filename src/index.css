@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Global smooth transition variables */
+:root {
+  transition-property: color, background-color, border-color;
+  transition-duration: 500ms;
+}

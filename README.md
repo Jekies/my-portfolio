@@ -1,73 +1,34 @@
-# React + TypeScript + Vite
+# Modern Full-Stack Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A lightweight, high-performance static portfolio website built to showcase responsive frontend architectures, production-ready full-stack tools, and automated data pipelines. 
 
-Currently, two official plugins are available:
+## 🚀 Active Deployments
+* **Sari-Sari Store POS:** A database-driven Point of Sale engine featuring real-time local cash transaction tracking and inventory analytical dashboards. Built with **React**, **Supabase**, and **TypeScript**.
+* **Teacher Portal:** An educational automation portal optimized for bulk grading verification sheets and seamless Excel data processing. Built with **Next.js**, **TanStack**, and **Node.js**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Development Pipeline (Upcoming)
+* **Automated SF9/SF10 PDF Generator:** A micro-SaaS processing standard student profiles to compile print-ready institutional card formats natively.
+* **Lokal-Quiz Exporter:** An offline-first classroom quiz builder exporting single-file, shareable HTML bundles deployable via local networks or physical media.
 
-## React Compiler
+## ⚡ Technical Highlights
+- **Zero Client-Side Routing Overhead:** Built as a flat, single-page architecture to guarantee instant cold-load times and eliminate client-side evaluation blocks.
+- **Dynamic Dark Mode:** Integrated native system theme detection and manual state overrides styled cleanly with Tailwind CSS.
+- **Continuous Integration (CI/CD):** Connected to an automated webhook listener for seamless, zero-downtime production builds on every code sync.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🔧 Local Development
 
-## Expanding the ESLint configuration
+To run this project locally, ensure you have [Node.js](https://nodejs.org/) installed, then follow these steps:
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. Clone this repository to your local drive.
+2. Install the lightweight development dependencies:
+   ```bash
+   npm install
+Boot up the local compilation server:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Bash
+npm run dev
+Build the project for static production deployment:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Bash
+npm run build
+Designed and engineered by Jericho L. Kamantigue — 2026
